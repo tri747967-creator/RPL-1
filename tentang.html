@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tentang Kelas - X PPLG 2</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGASI -->
+    <nav class="navbar">
+
+          <!-- LIQUID GLASS -->
+    <div class="nav-indicator"></div>
+
+     <!-- MENU -->
+    <a href="index.html" class="nav-item">home</a>
+
+    <a href="jadwal.html" class="nav-item">jadwal</a>
+
+    <a href="anggota.html" class="nav-item">anggota</a>
+   
+    <a href="tentang.html" class ="nav-item active">tentang</a>
+
+    <a href="galeri.html" class="nav-item">galeri</a>
+ 
+
+    </nav>
+
+
+    <!-- TENTANG KELAS -->
+    <main class="tentang">
+
+        <h1>TENTANG KELAS</h1>
+
+        <p class="subjudul">
+            X Pengembangan Perangkat Lunak dan Gim 2
+        </p>
+
+        <section class="info-kelas">
+
+            <div class="info-card">
+                <h2>🏫 Kelas</h2>
+                <p>X PPLG 2</p>
+            </div>
+
+            <div class="info-card">
+                <h2>💻 Jurusan</h2>
+                <p>
+                    Pengembangan Perangkat Lunak dan Gim
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h2>👩‍🏫 Wali Kelas</h2>
+                <p>
+                    Khilmia Khoirunisa WS, S.Pd
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h2>👥 Jumlah Siswa</h2>
+                <p>
+                    38 Siswa
+                </p>
+            </div>
+
+        </section>
+
+
+        <section class="deskripsi-kelas">
+
+            <h2>Tentang X PPLG 2</h2>
+
+            <p>
+                X PPLG 2 merupakan salah satu kelas
+                Pengembangan Perangkat Lunak dan Gim.
+                Website ini dibuat sebagai tempat untuk
+                menyimpan informasi, kegiatan, dan
+                kenangan bersama selama menjadi bagian
+                dari kelas X PPLG 2.
+            </p>
+
+        </section>
+
+
+        <section class="quote-kelas">
+
+            <p>
+                "Satu kelas, satu cerita, banyak kenangan."
+            </p>
+
+        </section>
+
+    </main>
+ <script>
+
+const nav=document.querySelector(".navbar");
+const glass=document.querySelector(".nav-indicator");
+const items=document.querySelectorAll(".nav-item");
+
+function move(item){
+    glass.style.left=item.offsetLeft+"px";
+    glass.style.width=item.offsetWidth+"px";
+}
+
+items.forEach(item=>{
+    item.addEventListener("click",e=>{
+
+        items.forEach(i=>i.classList.remove("active"));
+        item.classList.add("active");
+
+        move(item);
+    });
+});
+
+window.onload=()=>{
+    move(document.querySelector(".active"));
+};
+
+</script>
+</body>
+
+
+</body>
+</html>
