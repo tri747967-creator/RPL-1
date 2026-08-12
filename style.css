@@ -478,27 +478,22 @@ h1 {
 ========================= */
 
 .gallery {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
     padding: 20px;
-    body {
-    color: white;
-}
-
-h1 {
-    color: white;
-}
 }
 
 
-/* Kotak + */
+/* =========================
+   KOTAK TAMBAH FOTO
+========================= */
 
 .upload-box {
+    width: 180px;
     height: 180px;
 
-    border: 3px dashed white;
-    border-radius: 20px;
+    margin: 0 auto 25px auto;
+
+    border: 2px dashed white;
+    border-radius: 18px;
 
     display: flex;
     justify-content: center;
@@ -506,44 +501,75 @@ h1 {
 
     cursor: pointer;
 
-    background: rgba(255,255,255,0.08);
+    background: rgba(255, 255, 255, 0.08);
 
-    transition: 0.2s;
-}
-
-
-.upload-box:hover {
-    background: rgba(255,255,255,0.15);
+    box-sizing: border-box;
 }
 
 
 /* Logo + */
 
 .upload-box span {
-    font-size: 80px;
+    font-size: 90px;
     color: white;
     font-weight: bold;
+    line-height: 1;
 }
 
 
-/* Foto */
+/* =========================
+   FOTO-FOTO
+========================= */
 
 .gallery-photo {
-    width: 100%;
-    height: 180px;
+    width: 370px;
+    height: 300px;
 
     object-fit: cover;
 
-    border-radius: 20px;
+    border-radius: 18px;
+
+    flex-shrink: 0;
 
     display: block;
 }
 
 
-/* Status */
+/* Container foto dibuat menyamping */
 
-#status {
-    text-align: center;
-    color: white;
-    margin: 15px;
+.gallery {
+    display: block;
+}
+
+
+/* =========================
+   AREA FOTO HORIZONTAL
+========================= */
+
+#photo-list {
+    display: flex;
+
+    gap: 20px;
+
+    overflow-x: auto;
+
+    overflow-y: hidden;
+
+    padding-bottom: 20px;
+
+    -webkit-overflow-scrolling: touch;
+
+    scroll-behavior: smooth;
+}
+
+
+/* Scrollbar */
+
+#photo-list::-webkit-scrollbar {
+    height: 20px;
+}
+
+#photo-list::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 10px;
 }

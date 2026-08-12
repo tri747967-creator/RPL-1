@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Galeri - X PPLG 2</title>
+    <title>Galeri - X </title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -35,7 +35,7 @@
     </nav>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>h1 {Galeri Kelas X PPLG 2} h1</title>
+    <title>Galeri kelas X pplg 2</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -45,23 +45,33 @@
 
 <body>
 
-    <h1>📸 Galeri Kelas X PPLG 2</h1>
+    <h1 style="color: white !important;">
+    📸 Galeri Kelas X PPLG 2
+</h1>
 
-    <div class="gallery" id="gallery">
+     <div class="gallery">
 
-        <!-- Tombol tambah -->
-        <label class="upload-box">
-            <span>+</span>
+    <!-- KOTAK TAMBAH -->
+    <label class="upload-box">
 
-            <input
-                type="file"
-                id="fileInput"
-                accept="image/*"
-                hidden
-            >
-        </label>
+        <span>+</span>
 
-    </div>
+        <input
+            type="file"
+            id="fileInput"
+            accept="image/*"
+            hidden
+        >
+
+    </label>
+
+
+    <!-- DERETAN FOTO -->
+    <div id="photo-list"></div>
+
+</div>
+
+
 
     <p id="status"></p>
 

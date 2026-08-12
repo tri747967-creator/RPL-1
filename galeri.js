@@ -20,7 +20,7 @@ const supabaseClient = window.supabase.createClient(
 // ===============================
 
 const fileInput = document.getElementById("fileInput");
-const gallery = document.getElementById("gallery");
+const gallery = document.getElementById("photo-list");
 const statusText = document.getElementById("status");
 
 
